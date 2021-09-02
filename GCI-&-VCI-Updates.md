@@ -3,7 +3,7 @@
 ## 2021-09-02
 
 ### Sitewide
-* Dashboard loading improvements -- now loads over twice as fast due to re-indexing of backend
+* Dashboard speed improvements -- now loads over twice as fast due to re-indexing of backend
 
 
 ## 2021-08-06
