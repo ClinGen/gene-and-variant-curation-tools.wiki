@@ -2,7 +2,7 @@
 
 ## Contents
 
-* [GCI Curation Help](https://github.com/ClinGen/clincoded/wiki/GCI-Curation-Help)
+* [GCI Curation Help](https://github.com/ClinGen/gene-and-variant-curation-tools/wiki/GCI-Curation-Help)
 * [VCI Curation Help](https://github.com/ClinGen/clincoded/wiki/VCI-Curation-Help)
 * [GCI/VCI Update Notes](https://github.com/ClinGen/gene-and-variant-curation-tools/wiki/GCI-&-VCI-Updates-(Current))
 * [MONDO Search Help](https://github.com/ClinGen/clincoded/wiki/MONDO-Search-Help)
