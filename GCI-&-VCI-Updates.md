@@ -7,7 +7,7 @@
 * Dashboard speed improvements -- now loads over twice as fast due to re-indexing of backend
 
 ### Gene Curation Interface (GCI)
-* Custom API -- each GCEP affiliation can access and export their own customized data output in JSON format.  
+* Custom API -- each GCEP affiliation can access and export their own customized data output in JSON format  
 
 
 ## 2021-08-06
