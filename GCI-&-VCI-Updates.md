@@ -5,6 +5,7 @@
 ### Gene Curation Interface (GCI)
 * Evidence Summary linking improvement -- UI updated to make links to provisional and approved evidence summaries clearer
 * Preview Evidence Summary -- restricted access to display only for GCEP owner
+* Experimental info texts updated -- 'yellow box' texts updated by GCWG 
 
 
 
