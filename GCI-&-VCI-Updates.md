@@ -1,10 +1,17 @@
 # 2.0 GCI/VCI Platform
 
+## 2021-09-21
+
+### Gene Curation Interface (GCI)
+* Evidence Summary linking improvement -- UI updated to make links to provisional and approved evidence summaries clearer
+* Preview Evidence Summary -- restricted access to display only for GCEP owner
+
+
 
 ## 2021-09-02
 
 ### Sitewide
-* Dashboard speed improvements -- now loads over twice as fast due to re-indexing of backend
+* Dashboard speed improvement -- now loads over twice as fast due to re-indexing of backend
 
 ### Gene Curation Interface (GCI)
 * Custom API -- each GCEP affiliation can access and export a customized set of their own gene curation data in JSON format  
