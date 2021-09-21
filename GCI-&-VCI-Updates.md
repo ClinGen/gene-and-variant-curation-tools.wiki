@@ -11,7 +11,7 @@
 ## 2021-09-02
 
 ### Sitewide
-* Dashboard speed improvement -- now loads over twice as fast due to re-indexing of backend
+* Dashboard speed improvement -- now loads over twice as fast due to re-indexing of affiliations, access to bulk snapshots, and preinstantiation of microservices
 
 ### Gene Curation Interface (GCI)
 * Custom API -- each GCEP affiliation can access and export a customized set of their own gene curation data in JSON format  
