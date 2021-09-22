@@ -7,6 +7,8 @@
 * Preview Evidence Summary -- restricted access to display only for GCEP owner
 * Experimental info texts updated -- 'yellow box' texts updated by GCWG 
 
+### Variant Curation Interface (VCI)
+* SCV automatic updates -- SCV data updated via ClinGen's ClinVar submitter service to allow automatic updates of SCV data in user-generated ClinVar submission files
 
 
 ## 2021-09-02
