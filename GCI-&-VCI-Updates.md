@@ -1,5 +1,11 @@
 # 2.0 GCI/VCI Platform
 
+## 2021-09-24
+
+### Gene Curation Interface (GCI)
+* Alphabetize pulldown lists -- Affiliations, Contributors, and Secondary Approvers pulldown lists are now all alphabetized
+
+
 ## 2021-09-21
 
 ### Gene Curation Interface (GCI)
