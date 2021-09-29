@@ -1,5 +1,11 @@
 # 2.0 GCI/VCI Platform
 
+## 2021-10-01
+
+### Variant Curation Interface (VCI)
+* CIViC link -- variants with CIViC data now have a link to that resource displayed in the external resources table of the basic info tab
+
+
 ## 2021-09-24
 
 ### Gene Curation Interface (GCI)
