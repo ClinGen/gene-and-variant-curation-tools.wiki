@@ -6,7 +6,7 @@
 * BRCA Exchange link -- variants with BRCA Exchange data now have a link to that resource displayed in the external resources table of the basic info tab
 
 
-## 2021-10-05
+## 2021-10-01
 
 ### Variant Curation Interface (VCI)
 * CIViC link -- variants with CIViC data now have a link to that resource displayed in the external resources table of the basic info tab
