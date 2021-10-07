@@ -1,5 +1,11 @@
 # 2.0 GCI/VCI Platform
 
+## 2021-10-08
+
+### Variant Curation Interface (VCI)
+* BRCA Exchange link -- variants with BRCA Exchange data now have a link to that resource displayed in the external resources table of the basic info tab
+
+
 ## 2021-10-05
 
 ### Variant Curation Interface (VCI)
