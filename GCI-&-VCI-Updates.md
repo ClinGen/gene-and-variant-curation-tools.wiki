@@ -5,6 +5,10 @@
 ### Sitewide
 * Text formatting in evidence summaries -- paragraph and line breaks saved and displayed in GCI and VCI evidence summaries
 
+### Variant Curation Interface (VCI)
+* Hypothes.is link -- variants with Hypothes.is annotations now have a link to that resource displayed in the header
+
+
 ## 2021-10-08
 
 ### Variant Curation Interface (VCI)
