@@ -1,6 +1,6 @@
 # 2.0 GCI/VCI Platform
 
-## 2021-10-25
+## 2021-10-28
 
 ### Sitewide
 * Text formatting in evidence summaries -- paragraph and line breaks saved and displayed in GCI and VCI evidence summaries
