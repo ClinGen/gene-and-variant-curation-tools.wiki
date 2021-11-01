@@ -9,7 +9,7 @@
 ## 2021-11-01
 
 ### Variant Curation Interface (VCI)
-* Hypothes.is link -- variants with Hypothes.is annotations now have a link to that resource displayed in the header
+* Hypothes.is link -- variants with Baseline C3 Community annotations now have a link to those annotations within the Hypothes.is resource displayed in the header
 
 
 ## 2021-10-08
