@@ -1,9 +1,12 @@
 # 2.0 GCI/VCI Platform
 
-## 2021-10-29
+## 2021-11-TBD
 
 ### Sitewide
 * Text formatting in evidence summaries -- paragraph and line breaks saved and displayed in GCI and VCI evidence summaries
+
+
+## 2021-11-01
 
 ### Variant Curation Interface (VCI)
 * Hypothes.is link -- variants with Hypothes.is annotations now have a link to that resource displayed in the header
