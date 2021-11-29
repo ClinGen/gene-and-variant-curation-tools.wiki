@@ -2,8 +2,8 @@
 
 ## 2021-12-TBD
 
-### Sitewide
-* Text formatting in evidence summaries -- paragraph and line breaks saved and displayed in GCI and VCI evidence summaries
+### Gene Curation Interface (GCI)
+* Text formatting in evidence summaries -- comprehensive text editing capabilities (e.g. paragraph/line breaks, bold, italics, etc.) in GCI evidence summaries can now be saved, displayed and published
 
 
 ## 2021-11-01
