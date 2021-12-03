@@ -8,7 +8,7 @@
 ## 2021-12-03
 
 ### Variant Curation Interface (VCI)
-* Specification document support -- users can now add a specification document to VCI curations, as well as link to the CSpec specifications for each individual critera codes. 
+* Specification document support -- users can now add a specification document to VCI curations, as well as link to the CSpec specifications for each individual ACMG criteria code 
 
 ## 2021-11-01
 
