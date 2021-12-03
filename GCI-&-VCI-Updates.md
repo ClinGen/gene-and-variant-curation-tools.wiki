@@ -5,6 +5,10 @@
 ### Gene Curation Interface (GCI)
 * Text formatting in evidence summaries -- comprehensive text editing capabilities (e.g. paragraph/line breaks, bold, italics, etc.) in GCI evidence summaries can now be saved, displayed and published
 
+## 2021-12-03
+
+### Variant Curation Interface (VCI)
+* Specification document support -- users can now add a specification document to VCI curations, as well as link to the CSpec specifications for each individual critera codes. 
 
 ## 2021-11-01
 
