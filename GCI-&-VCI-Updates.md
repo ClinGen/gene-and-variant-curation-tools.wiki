@@ -1,6 +1,6 @@
 # 2.0 GCI/VCI Platform
 
-## 2021-12-TBD
+## 2021-12-15
 
 ### Gene Curation Interface (GCI)
 * Text formatting in evidence summaries -- comprehensive text editing capabilities (e.g. paragraph/line breaks, bold, italics, etc.) in GCI evidence summaries can now be saved, displayed and published
