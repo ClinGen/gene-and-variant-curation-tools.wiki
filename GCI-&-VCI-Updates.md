@@ -1,5 +1,11 @@
 # 2.0 GCI/VCI Platform
 
+## 2022-01-11
+
+### Variant Curation Interface (VCI) 
+* All sections of the VCI now display the term "Classification" when referring to the 5 ACMG classification categories (Benign/Likely Benign/ Variant of Uncertain Significance/Likely Pathogenic/Pathogenic).
+
+
 ## 2021-12-15
 
 ### Gene Curation Interface (GCI)
