@@ -1,7 +1,7 @@
 # 2.0 GCI/VCI Platform
 
 
-## 03-01-2022
+## 2022-03-01
 
 ### Variant Curation Interface (VCI) 
 * Curation restricted within the UI for obsolete MONDO IDs
