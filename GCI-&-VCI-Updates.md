@@ -1,9 +1,27 @@
 # 2.0 GCI/VCI Platform
 
+
+## 03-01-2022
+
+### Variant Curation Interface (VCI) 
+* Curation restricted within the UI for obsolete MONDO IDs
+* Improved the "Saved Provisional and Approved" UI experience
+* Improved dashboard performance
+
+### Gene Curation Interface (GCI) 
+* GCI records updated so that each GDM only has one GCEP owner
+* Restricted gene curation to GCEPs only
+* Curation restricted within the UI for obsolete MONDO IDs
+
+### Sitewide
+* Affiliation data now available via API 
+* Improved affiliations field in users table
+
+
 ## 2022-01-11
 
 ### Variant Curation Interface (VCI) 
-* All sections of the VCI now display the term "Classification" when referring to the 5 ACMG classification categories (Benign/Likely Benign/ Variant of Uncertain Significance/Likely Pathogenic/Pathogenic).
+* All sections of the VCI now display the term "Classification" when referring to the 5 ACMG classification categories (Benign/Likely Benign/ Variant of Uncertain Significance/Likely Pathogenic/Pathogenic)
 
 
 ## 2021-12-15
