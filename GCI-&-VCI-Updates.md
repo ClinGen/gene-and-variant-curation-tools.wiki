@@ -8,6 +8,7 @@
 * Improved the "Saved Provisional and Approved" UI experience
 * Improved dashboard performance
 * Published and disseminated VCI paper
+* Workflow updates to Variant Prioritization (VP)
 
 ### Gene Curation Interface (GCI) 
 * GCI records updated so that each GDM only has one GCEP owner
