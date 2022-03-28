@@ -7,6 +7,7 @@
 * Curation restricted within the UI for obsolete MONDO IDs
 * Improved the "Saved Provisional and Approved" UI experience
 * Improved dashboard performance
+* Published and disseminated VCI paper
 
 ### Gene Curation Interface (GCI) 
 * GCI records updated so that each GDM only has one GCEP owner
