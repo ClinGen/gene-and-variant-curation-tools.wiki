@@ -80,7 +80,7 @@
 * Custom API -- each GCEP affiliation can access and export a customized set of their own gene curation data in JSON format  
 
 
-## 2021-08-06
+## 2021-09-01
 
 ### Variant Curation Interface (VCI)
 * Variant Prioritization (VP) -- This feature supports curators in exploring all variants in ClinGen's Allele Registry for select genes, providing curators with filters for specific associated variant data including some ClinVar statuses, gnomAD v2.1.1 subpopulation allele frequencies, REVEL predictor scores, and VCI curation statuses.  This first version of the VP supports the following genes: CDH1, GAA, GJB2, HRAS, MAP2K1, MAP2K2, MYH7, PAH, PTEN, PTPN11, RAF1, RUNX1, SHOC2, SLC26A4, and SOS1.  The data for the VP is supplied by ClinGen's Linked Data Hub (LDH). 
