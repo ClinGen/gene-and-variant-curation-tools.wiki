@@ -4,7 +4,7 @@
 
 ### Gene Curation Interface (GCI) 
 * Default SOP version switched to version 9 (SOPv9)
-* Approval Date is now a required field
+* Final Approval Date is now a required field
 * 0.25 increments added to scoring pulldowns
 
 
