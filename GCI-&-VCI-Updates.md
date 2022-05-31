@@ -1,5 +1,18 @@
 # 2.0 GCI/VCI Platform
 
+## 2022-05-31
+
+### Gene Curation Interface (GCI) 
+* Default SOP version switched to version 9 (SOPv9)
+* Approval Date is now a required field
+* 0.25 increments added to scoring pulldowns
+
+
+## 2022-05-14
+
+### Gene Curation Interface (GCI) 
+* New "Test Site Example Affiliation" attached to all users in the Test Interface, thus allowing all users to access the test version of the GCI and to try out how affiliations work
+
 
 ## 2022-03-01
 
