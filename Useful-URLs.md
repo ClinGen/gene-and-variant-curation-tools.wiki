@@ -19,3 +19,7 @@ Pathogenicity Calculator: [http://calculator.clinicalgenome.org/](http://calcula
 Evidence Repository: [https://erepo.clinicalgenome.org/](https://erepo.clinicalgenome.org/)
 
 Linked Data Hub: [https://ldh.clinicalgenome.org/](https://ldh.clinicalgenome.org/)
+
+Actionability Curation Interface (ACI): [https://actionability.clinicalgenome.org/](https://actionability.clinicalgenome.org/)
+
+
