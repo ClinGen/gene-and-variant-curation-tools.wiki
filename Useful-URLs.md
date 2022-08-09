@@ -10,7 +10,7 @@ VCI/GCI Demo Site: [https://curation-test.clinicalgenome.org](https://curation-t
 
 ClinGen Gene Curation: [https://clinicalgenome.org/curation-activities/gene-disease-validity/](https://clinicalgenome.org/curation-activities/gene-disease-validity/)
 
-CliGen Variant Curation: [https://clinicalgenome.org/curation-activities/variant-pathogenicity/u](https://clinicalgenome.org/curation-activities/variant-pathogenicity/)
+CliGen Variant Curation: [https://clinicalgenome.org/curation-activities/variant-pathogenicity/](https://clinicalgenome.org/curation-activities/variant-pathogenicity/)
 
 Gene-Disease Clinical Validity SOP: [https://www.clinicalgenome.org/curation-activities/gene-disease-validity/educational-and-training-materials/standard-operating-procedures/](https://www.clinicalgenome.org/curation-activities/gene-disease-validity/educational-and-training-materials/standard-operating-procedures/)
 
