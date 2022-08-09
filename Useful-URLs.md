@@ -6,6 +6,9 @@ Variant and Gene Curation Interfaces (VCI/GCI): [https://curation.clinicalgenome
 
 VCI/GCI Demo Site: [https://curation-test.clinicalgenome.org](https://curation-test.clinicalgenome.org)
 
+Actionability Curation Interface (ACI): [https://actionability.clinicalgenome.org/](https://actionability.clinicalgenome.org/)
+
+
 ## ClinGen Curation Resources
 
 ClinGen Gene Curation: [https://clinicalgenome.org/curation-activities/gene-disease-validity/](https://clinicalgenome.org/curation-activities/gene-disease-validity/)
@@ -24,6 +27,5 @@ Evidence Repository: [https://erepo.clinicalgenome.org/](https://erepo.clinicalg
 
 Linked Data Hub: [https://ldh.clinicalgenome.org/](https://ldh.clinicalgenome.org/)
 
-Actionability Curation Interface (ACI): [https://actionability.clinicalgenome.org/](https://actionability.clinicalgenome.org/)
 
 
