@@ -1,6 +1,6 @@
 # Useful URLs
 
-## Curation Interfaces
+## ClinGen Curation Interfaces
 
 Variant and Gene Curation Interfaces (VCI/GCI): [https://curation.clinicalgenome.org](https://curation.clinicalgenome.org)
 
