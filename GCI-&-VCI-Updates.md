@@ -1,5 +1,60 @@
 # 2.0 GCI/VCI Platform
 
+## 2022-08-12
+
+### Sitewide
+* Generate all variant titles using the Community Standard Title provided by the ClinGen Allele Registry
+
+### Gene Curation Interface (GCI) 
+* Acknowledgements panel updated with contextual help
+* 6 non-human model organisms added as options in the pulldowns for both Rescue and Model Systems Experiment types
+* model organism pulldowns updates to allow for type-ahead searches
+
+## 2022-08-02
+
+### Sitewide
+* Improved links to Help support in header, including links to the new Help documentation in GitBook
+
+
+## 2022-07-28
+
+### Gene Curation Interface (GCI)
+* Send full status update message to Data Exchange whenever a GDM transfer and/or disease change occurs
+* 'Notes' field added for GDM transfers
+
+
+## 2022-07-25
+
+### Variant Curation Interface (VCI) 
+* Display MANE Select and MANE Clinical labels on the Basic Information tab transcript tables
+
+
+## 2022-07-06
+
+### Sitewide 
+* Added APP_STAGE environment so can create user with different properties
+* Affiliations sorted in ascending alphabetical order
+* Disable allow obsolete disease to be selected and associated with any objects.
+* Add obsolete disease icon to dashboard tables, GDM curation page header and details sections
+* Updated to React v16.14
+
+### Variant Curation Interface (VCI)
+* Display obsolete disease icon if VCI interpretation associated with obsolete disease
+* CSpec backend changes and link in VCI header
+* Changes to hypothes.is linkout logo and text changes
+* 'Add in New Format' button to VCI Case Segregation page
+* PM3 tracking report
+* UI changes to handle CSpec link with criteria panels
+* Minor comment fix in AuditTrail, revert config to gcsop8
+* Added VP wiki page to external linkout in header
+* Added better error handling/UI when requests fail on GeneSearch
+
+### Gene Curation Interface (GCI)
+* When add/edit/view GCI evidence, disallow copy obsolete disease and display obsolete disease icon if appropriate
+* Do not allow to approve or publish classification if GDM associated with obsolete disease
+* When directing user through approval process after saving classification, only guide up to provisional if GDM is associated with obsolete disease
+* For Animal Model Only tag, check there's no altered/modified classification
+
 ## 2022-05-31
 
 ### Gene Curation Interface (GCI) 
@@ -42,7 +97,7 @@
 ## 2021-12-15
 
 ### Gene Curation Interface (GCI)
-* Text formatting in evidence summaries -- comprehensive text editing capabilities (e.g. paragraph/line breaks, bold, italics, etc.) in GCI evidence summaries can now be saved, displayed and published
+* Text formatting in evidence summaries via markdown editor -- comprehensive text editing capabilities (e.g. paragraph/line breaks, bold, italics, etc.) in GCI evidence summaries can now be saved, displayed and published
 
 ## 2021-12-03
 
