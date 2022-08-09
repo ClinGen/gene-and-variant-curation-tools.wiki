@@ -1,8 +1,10 @@
 # Welcome to the ClinGen GCI & VCI wiki!
 
-## Contents
+## Current Content
 
 * [GCI/VCI Update Notes](https://github.com/ClinGen/gene-and-variant-curation-tools/wiki/GCI-&-VCI-Updates) - updated when new features are released! 
+
+## Retired Content
 
 The following documents have been retired as of July 2022, please see: [Curation Help for GCI](https://github.com/ClinGen/gene-and-variant-curation-tools/wiki/Curation-Help-for-GCI) for our new and improved documentation! 
 
