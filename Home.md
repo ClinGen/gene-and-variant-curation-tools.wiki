@@ -6,7 +6,7 @@
 
 ## Retired Content
 
-The following documents have been retired as of July 2022, please see: [Curation Help for VCI/GCI](https://github.com/ClinGen/gene-and-variant-curation-tools/wiki/Curation-Help-for-GCI) for our new and improved documentation! 
+The following documents have been retired as of July 2022, please see: [Curation Help for VCI/GCI](https://github.com/ClinGen/gene-and-variant-curation-tools/wiki/Curation-Help-for-GCI) for our new and improved curation interfaces help documentation! 
 
 ~~[Curation Help for VCI](https://github.com/ClinGen/gene-and-variant-curation-tools/wiki/Curation-Help-for-VCI)~~
 
