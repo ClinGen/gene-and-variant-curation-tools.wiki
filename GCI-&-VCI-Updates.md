@@ -1,9 +1,11 @@
 # 2.0 GCI/VCI Platform
 
-## 2022-08-12
+## 2022-08-TBD
 
 ### Sitewide
 * Generate all variant titles using the Community Standard Title provided by the ClinGen Allele Registry
+
+## 2022-08-12
 
 ### Gene Curation Interface (GCI) 
 * Acknowledgements panel updated with contextual help
