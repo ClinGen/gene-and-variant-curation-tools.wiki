@@ -5,6 +5,14 @@
 ### Sitewide
 * Generate all variant titles using the Community Standard Title provided by the ClinGen Allele Registry
 
+
+## 2022-08-18
+
+### Gene Curation Interface (GCI) 
+* Added 6 new organisms to the non-human model organism pulldowns for both Model Systems and Rescue Experiment types
+* Updated non-human model organism pulldowns to allow for type-ahead search functionality
+
+
 ## 2022-08-12
 
 ### Gene Curation Interface (GCI) 
