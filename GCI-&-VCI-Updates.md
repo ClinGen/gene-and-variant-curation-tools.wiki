@@ -17,8 +17,7 @@
 
 ### Gene Curation Interface (GCI) 
 * Acknowledgements panel updated with contextual help
-* 6 non-human model organisms added as options in the pulldowns for both Rescue and Model Systems Experiment types
-* model organism pulldowns updates to allow for type-ahead searches
+
 
 ## 2022-08-02
 
