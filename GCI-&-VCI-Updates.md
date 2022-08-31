@@ -1,6 +1,6 @@
 # 2.0 GCI/VCI Platform
 
-## 2022-08-TBD
+## 2022-09-TBD
 
 ### Sitewide
 * Generate all variant titles using the Community Standard Title provided by the ClinGen Allele Registry
