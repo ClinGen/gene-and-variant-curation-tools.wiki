@@ -1,15 +1,17 @@
 # 2.0 GCI/VCI Platform
 
+
+## 2022-10-14
+
+### Sitewide
+* Generate all variant titles using the Community Standard Title provided by the ClinGen Allele Registry
+
+
+
 ## 2022-10-07
 
 ### Variant Curation Interface (VCI) 
 * ClinVar bulk submission, allowing grouping of ClinVar submissions within the VCI to generate a batch output - alpha version released for VCI stakeholder testing
-
-
-## 2022-10-03
-
-### Sitewide
-* Generate all variant titles using the Community Standard Title provided by the ClinGen Allele Registry
 
 
 ## 2022-08-18
