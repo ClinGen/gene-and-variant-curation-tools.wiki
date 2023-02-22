@@ -10,6 +10,8 @@
 
 ### Variant Curation Interface (VCI)
 * LitVar link -- variants with hits in LitVar now have a link to that resource displayed in the external resources table of the basic info tab and the number of hits is shown in parentheses.
+* support for versioned CSpec links in VCI (links to specific document version)
+* new genes available in the Variant Prioritization (VP) feature in the VCI (increased from 36 genes to 104 genes)
 
 
 ## 2022-10-14
