@@ -1,11 +1,21 @@
 # 2.0 GCI/VCI Platform
 
+## 2023-02-22
+
+### Gene Curation Interface (GCI)
+* Case/Control Contradictory/Review options -- ability added to select Review and Contradicts as options for Case/Control evidence, and if Contradicts is selected, contradictory evidence will be indicated on the classification matrix page, as well as in the Evidence summary.
+
+
+## 2023-02-14
+
+### Variant Curation Interface (VCI)
+* LitVar link -- variants with hits in LitVar now have a link to that resource displayed in the external resources table of the basic info tab and the number of hits is shown in parentheses.
+
 
 ## 2022-10-14
 
 ### Sitewide
 * Generate all variant titles using the Community Standard Title provided by the ClinGen Allele Registry
-
 
 
 ## 2022-10-07
