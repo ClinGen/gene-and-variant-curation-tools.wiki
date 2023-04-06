@@ -1,5 +1,11 @@
 # 2.0 GCI/VCI Platform
 
+## 2023-03-17
+
+### Gene Curation Interface (GCI)
+* Preview Evidence Summary links -- the labels for each evidence type within the Preview Evidence Summary table now provide a link back to where the data associated with that evidence can be edited. This improves the navigation within the UI. Now, if you discover an error or typo, it can be corrected easily by clicking on the "Label" name in the leftmost column in the table; this will open a new tab where that evidence can be edited. 
+
+
 ## 2023-02-22
 
 ### Gene Curation Interface (GCI)
