@@ -3,9 +3,14 @@
 ## 2023-04-TBD(soon)
 
 ### Gene Curation Interface (GCI)
-* Enable the scoring and publishing of CNVs during Gene Curation -- support the use of the ClinGen Allele Registry's CACN IDs for copy number variants added into the GCI
+* Gene Tracker precuration ID required to start GDM - ready for release but requires user education first
 * OLS v4 update -- updating the modals for bringing in MONDO terms to get data via EBI's OLS version 4 API (currently on v3)
 
+
+## 2023-04-06
+
+### Gene Curation Interface (GCI)
+* Enable the scoring and publishing of CNVs during Gene Curation -- support the use of the ClinGen Allele Registry's CACN IDs for copy number variants added into the GCI.
 
 ## 2023-03-17
 
