@@ -7,7 +7,7 @@
 * OLS v4 update -- updating the modals for bringing in MONDO terms to get data via EBI's OLS version 4 API (currently on v3)
 
 
-## 2023-04-06
+## 2023-04-07
 
 ### Gene Curation Interface (GCI)
 * Enable the scoring and publishing of CNVs during Gene Curation -- support the use of the ClinGen Allele Registry's CACN IDs for copy number variants added into the GCI.
