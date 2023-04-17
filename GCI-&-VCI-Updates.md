@@ -1,9 +1,14 @@
 # 2.0 GCI/VCI Platform
 
-## 2023-04-TBD(soon)
+## 2023-06-TBD(soon)
 
 ### Gene Curation Interface (GCI)
 * Gene Tracker precuration ID required to start GDM - ready for release but requires user education first
+
+
+## 2023-04-17
+
+### Sitewide
 * OLS v4 update -- updating the modals for bringing in MONDO terms to get data via EBI's OLS version 4 API (currently on v3)
 
 
