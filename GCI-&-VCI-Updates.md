@@ -9,7 +9,7 @@
 ## 2023-04-17
 
 ### Sitewide
-* OLS v4 update -- updating the modals for bringing in MONDO terms to get data via EBI's OLS version 4 API (currently on v3)
+* OLS v4 update -- updating the modals for bringing in MONDO terms to get data via EBI's OLS version 4 API (was v3)
 
 
 ## 2023-04-07
