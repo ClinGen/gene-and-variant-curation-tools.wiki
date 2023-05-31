@@ -3,7 +3,7 @@
 ## 2023-06-01
 
 ### Gene Curation Interface (GCI)
-* Gene Tracker precuration ID required to start GDM - ready for release but requires user education first
+* Gene Tracker precuration ID required to start GDM 
 
 
 ## 2023-04-17
