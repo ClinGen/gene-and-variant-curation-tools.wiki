@@ -1,6 +1,6 @@
 # 2.0 GCI/VCI Platform
 
-## 2023-06-01(coming soon)
+## 2023-06-01
 
 ### Gene Curation Interface (GCI)
 * Gene Tracker precuration ID required to start GDM - ready for release but requires user education first
