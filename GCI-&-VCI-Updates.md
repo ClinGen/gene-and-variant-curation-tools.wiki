@@ -1,5 +1,10 @@
 # 2.0 GCI/VCI Platform
 
+## 2023-07-11
+
+### Sitewide 
+* Fixed display issue for non-affiliation dashboards 
+
 ## 2023-06-01
 
 ### Gene Curation Interface (GCI)
