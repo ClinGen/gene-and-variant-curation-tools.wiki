@@ -1,5 +1,10 @@
 # 2.0 GCI/VCI Platform
 
+## 2023-07-20
+
+### Gene Curation Interface (GCI)
+* Text updates to the GCI  
+
 ## 2023-07-11
 
 ### Sitewide 
