@@ -1,5 +1,12 @@
 # 2.0 GCI/VCI Platform
 
+## 2023-09-06
+
+### Variant Curation Interface (VCI)
+* Duplicated PMIDs warning in Case/Seg -- a warning is now displayed to users in the case/segregation evidence table; when two PMIDs are from the same source they are both highlighted
+* Disease now required in order to publish
+
+
 ## 2023-07-20
 
 ### Gene Curation Interface (GCI)
