@@ -9,10 +9,10 @@
 ## 2023-09-28
 
 ### Variant Curation Interface (VCI)
-* curators can capture their curation reasons and publish them to the ERepo
+* Curators can capture their curation reasons and publish them to the ERepo
 
 ### Gene Curation Interface (GCI)
-* curators can capture their curation reasons and publish them to the ClinGen website
+* Curators can capture their curation reasons and publish them to the ClinGen website
 
 
 ## 2023-09-06
