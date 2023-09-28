@@ -1,11 +1,25 @@
 # 2.0 GCI/VCI Platform
 
+
+## 2023-10-TBD
+
+### Variant Curation Interface (VCI)
+* Book Articles with PMIDs can now be used as evidence
+
+## 2023-09-28
+
+### Variant Curation Interface (VCI)
+* curators can capture their curation reasons and publish them to the ERepo
+
+### Gene Curation Interface (GCI)
+* curators can capture their curation reasons and publish them to the ClinGen website
+
+
 ## 2023-09-06
 
 ### Variant Curation Interface (VCI)
 * Duplicated PMIDs warning in Case/Seg -- a warning is now displayed to users in the case/segregation evidence table; when two PMIDs are from the same source they are both highlighted
 * Disease now required in order to publish
-* Book Articles with PMIDs can now be used as evidence
 
 
 ## 2023-07-20
