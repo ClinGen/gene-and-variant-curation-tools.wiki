@@ -1,6 +1,12 @@
 # 2.0 GCI/VCI Platform
 
 
+## 2023-11-21
+
+### Variant Curation Interface (VCI) 
+# There is a more streamlined process for adding evidence repository publishing rights to approved ClinGen VCEPs. 
+# Added a warning next to the REVEL scores. 
+
 ## 2023-10-TBD
 
 ### Variant Curation Interface (VCI)
