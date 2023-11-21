@@ -1,6 +1,5 @@
 # 2.0 GCI/VCI Platform
 
-
 ## 2023-11-21
 
 ### Variant Curation Interface (VCI) 
