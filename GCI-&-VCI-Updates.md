@@ -9,6 +9,7 @@
 
 ### Variant Curation Interface (VCI) and Gene Curation Interface (GCI)
 * The test interface underwent the annual data wipe, this does not impact any of the curations in the production version 
+* CIViC links have been updated to be compatible with the CIViC v2 REST API 
 
 ## 2023-12-18
 
