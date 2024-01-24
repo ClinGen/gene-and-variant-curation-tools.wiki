@@ -8,18 +8,19 @@
 ## 2024-01-14
 
 ### Variant Curation Interface (VCI) and Gene Curation Interface (GCI)
-* The test interface underwent the annual data wipe, this does not impact any of the curations in the production version. 
+* The test interface underwent the annual data wipe, this does not impact any of the curations in the production version 
 
 ## 2023-12-18
 
 ### Variant Curation Interface (VCI) 
 * Curation URls are now a part of the dashboard .csv download  
+* The gnomAD links now correctly link to the variants in gnomAD v2 
 
 ## 2023-11-21
 
 ### Variant Curation Interface (VCI) 
 * There is a more streamlined process for adding evidence repository publishing rights to approved ClinGen VCEPs 
-* Added a warning next to the REVEL scores 
+* There is a warning and further information next to the displayed REVEL scores 
 
 ## 2023-10-TBD
 
