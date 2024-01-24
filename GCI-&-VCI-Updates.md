@@ -1,5 +1,20 @@
 # 2.0 GCI/VCI Platform
 
+## 2024-01-24
+
+### Variant Curation Interface (VCI) 
+* Variant IDs (both ClinGen Allele Registry and ClinVar when available) are now part of the dashboard .csv download 
+
+## 2024-01-14
+
+### Variant Curation Interface (VCI) and Gene Curation Interface (GCI)
+* The test interface underwent the annual data wipe, this does not impact any of the curations in the production version. 
+
+## 2023-12-18
+
+### Variant Curation Interface (VCI) 
+* Curation URls are now a part of the dashboard .csv download  
+
 ## 2023-11-21
 
 ### Variant Curation Interface (VCI) 
