@@ -1,5 +1,10 @@
 # 2.0 GCI/VCI Platform
 
+## 2023-10-TBD
+
+### Gene Curation Interface (GCI)
+* Book Articles with PMIDs can now be used as evidence
+
 
 ## 2024-03-12
 
@@ -32,10 +37,6 @@
 * There is a more streamlined process for adding evidence repository publishing rights to approved ClinGen VCEPs 
 * There is a warning and further information next to the displayed REVEL scores 
 
-## 2023-10-TBD
-
-### Variant Curation Interface (VCI)
-* Book Articles with PMIDs can now be used as evidence
 
 ## 2023-09-28
 
