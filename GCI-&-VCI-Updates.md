@@ -1,5 +1,14 @@
 # 2.0 GCI/VCI Platform
 
+
+## 2024-03-12
+
+### Variant Curation Interface (VCI) 
+* Updated XML parsing to support ClinVar changes. ClinVar updated their XML files and changed element names that we access for variant data. We updated our variant parsing function to support this change
+* Updated Hypothesis linking. Changes the page that we link to from the VCI. Instead of the first annotation in a list of annotations, we display a list of annotations via the search page for that tag (ClinVar ID or CAID). We have also added a tooltip next to the link for context/help
+* Updated BRCA Exchange smart link.  The VCI links to BRCA Exchange needed to be updated to due to their resource changing their output structure
+
+
 ## 2024-01-24
 
 ### Variant Curation Interface (VCI) 
