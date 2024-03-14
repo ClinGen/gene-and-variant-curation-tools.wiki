@@ -1,6 +1,6 @@
 # 2.0 GCI/VCI Platform
 
-## 2024-03-TBD
+## 2024-TBD
 
 ### Gene Curation Interface (GCI)
 * Book Articles with PMIDs can now be used as evidence
