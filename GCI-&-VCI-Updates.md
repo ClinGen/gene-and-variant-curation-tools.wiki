@@ -4,6 +4,8 @@
 
 ### Gene Curation Interface (GCI)
 * Book Articles with PMIDs can now be used as evidence
+* ClinVar submissions can now be used as evidence (release pending website completion)
+
 
 
 ## 2024-03-12
