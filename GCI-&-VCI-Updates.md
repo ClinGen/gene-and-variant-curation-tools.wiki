@@ -5,7 +5,8 @@
 ### Gene Curation Interface (GCI)
 * Book Articles with PMIDs can now be used as evidence
 * ClinVar submissions can now be used as evidence (release pending website team completion)
-* Additional scoring options now available in dropdown menu for scoring individual probands
+* Additional scoring options now available in dropdown menu for scoring individual homozygous probands
+* More model organisms have been added as experimental evidence options
 
 
 
