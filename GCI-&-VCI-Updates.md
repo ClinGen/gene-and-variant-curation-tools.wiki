@@ -6,8 +6,7 @@
 * Book Articles with PMIDs can now be used as evidence
 * ClinVar submissions can now be used as evidence (release pending website team completion)
 * Additional scoring options now available in dropdown menu for scoring individual homozygous probands
-* More model organisms have been added as experimental evidence options
-
+* More model organisms have been added as experimental evidence options: Ferret (Mustela putorius furo) 9669; Hydra (Hydra vulgaris) 6087; Anole (Anolis carolinensis) 28377; Aspergillus (Aspergillus nidulans) 162425; Neurospora (Neurospora crassa) 5141; Marmoset (Callithrix jacchus) 9483)
 
 
 ## 2024-03-12
