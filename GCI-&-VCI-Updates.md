@@ -1,5 +1,9 @@
 # 2.0 GCI/VCI Platform
 
+## 2024-05-13
+### Variant Curation Interface (VCI) 
+* Final approval date is now required to be set by the curators to match GCI functionality. 
+
 ## 2024-TBD
 
 ### Gene Curation Interface (GCI)
