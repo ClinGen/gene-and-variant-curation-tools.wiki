@@ -1,7 +1,7 @@
 # 2.0 GCI/VCI Platform
 
 ## 2024-08-08
-* ClinVar submissions can now be used as evidence (see [Help Documentation](https://vci-gci-docs.clinicalgenome.org/vci-gci-docs/gci-help/adding-clinvar-submissions) for details)
+* ClinVar submissions can now be used as gene curation evidence (see [Help Documentation](https://vci-gci-docs.clinicalgenome.org/vci-gci-docs/gci-help/adding-clinvar-submissions) for details)
 
 ## 2024-05-13
 ### Variant Curation Interface (VCI) 
