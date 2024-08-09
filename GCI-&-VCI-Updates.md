@@ -1,5 +1,8 @@
 # 2.0 GCI/VCI Platform
 
+## 2024-08-08
+* ClinVar submissions can now be used as evidence (see [Help Documentation](https://vci-gci-docs.clinicalgenome.org/vci-gci-docs/gci-help/adding-clinvar-submissions) for details)
+
 ## 2024-05-13
 ### Variant Curation Interface (VCI) 
 * Final approval date is now required to be set by the curators to match GCI functionality. 
@@ -8,7 +11,7 @@
 
 ### Gene Curation Interface (GCI)
 * Book Articles with PMIDs can now be used as evidence
-* ClinVar submissions can now be used as evidence (release pending website team completion)
+* ClinVar submissions can now be used as evidence (pending website time release)
 * Additional scoring options now available in dropdown menu for scoring individual homozygous probands
 * More model organisms have been added as experimental evidence options: Ferret (Mustela putorius furo) 9669; Hydra (Hydra vulgaris) 6087; Anole (Anolis carolinensis) 28377; Aspergillus (Aspergillus nidulans) 162425; Neurospora (Neurospora crassa) 5141; Marmoset (Callithrix jacchus) 9483)
 
