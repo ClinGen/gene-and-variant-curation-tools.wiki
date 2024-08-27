@@ -1,27 +1,24 @@
 # 2.0 GCI/VCI Platform
 
 ## 2024-08-13
+### Variant Curation Interface (VCI) 
 * The Variant Curation Interface now supports the criteria strength "Very Strong" for PM6, PS3, and PS4. 
 
-
 ## 2024-08-08
+### Gene Curation Interface (GCI)
 * ClinVar submissions can now be used as gene curation evidence (see [Help Documentation](https://vci-gci-docs.clinicalgenome.org/vci-gci-docs/gci-help/adding-clinvar-submissions) for details)
+
+## 2024-06-25
+### Gene Curation Interface (GCI)
+* More model organisms have been added as experimental evidence options: Ferret (Mustela putorius furo) 9669; Hydra (Hydra vulgaris) 6087; Anole (Anolis carolinensis) 28377; Aspergillus (Aspergillus nidulans) 162425; Neurospora (Neurospora crassa) 5141; Marmoset (Callithrix jacchus) 9483)
+* Additional scoring options now available in dropdown menu for scoring individual homozygous probands
 
 ## 2024-05-13
 ### Variant Curation Interface (VCI) 
 * Final approval date is now required to be set by the curators to match GCI functionality. 
 
-## 2024-TBD
-
-### Gene Curation Interface (GCI)
-* Book Articles with PMIDs can now be used as evidence
-* ClinVar submissions can now be used as evidence (pending website time release)
-* Additional scoring options now available in dropdown menu for scoring individual homozygous probands
-* More model organisms have been added as experimental evidence options: Ferret (Mustela putorius furo) 9669; Hydra (Hydra vulgaris) 6087; Anole (Anolis carolinensis) 28377; Aspergillus (Aspergillus nidulans) 162425; Neurospora (Neurospora crassa) 5141; Marmoset (Callithrix jacchus) 9483)
-
 
 ## 2024-03-12
-
 ### Variant Curation Interface (VCI) 
 * Updated XML parsing to support ClinVar changes. ClinVar updated their XML files and changed element names that we access for variant data. We updated our variant parsing function to support this change
 * Updated Hypothesis linking. Changes the page that we link to from the VCI. Instead of the first annotation in a list of annotations, we display a list of annotations via the search page for that tag (ClinVar ID or CAID). We have also added a tooltip next to the link for context/help
@@ -29,18 +26,15 @@
 
 
 ## 2024-01-24
-
 ### Variant Curation Interface (VCI) 
 * Variant IDs (both ClinGen Allele Registry and ClinVar when available) are now part of the dashboard .csv download 
 
 ## 2024-01-14
-
 ### Variant Curation Interface (VCI) and Gene Curation Interface (GCI)
 * The test interface underwent the annual data wipe, this does not impact any of the curations in the production version 
 * CIViC links have been updated to be compatible with the CIViC v2 REST API 
 
 ## 2023-12-18
-
 ### Variant Curation Interface (VCI) 
 * Curation URls are now a part of the dashboard .csv download  
 * The gnomAD links now correctly link to the variants in gnomAD v2 
