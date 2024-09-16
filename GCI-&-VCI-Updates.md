@@ -1,5 +1,10 @@
 # 2.0 GCI/VCI Platform
 
+## 2024-09-16
+### Gene Curation Interface (GCI)
+* Phase status can now be specified in the gene curation evidence for AR and semidominant conditions (see [Help Documentation](https://vci-gci-docs.clinicalgenome.org/vci-gci-docs/gci-help/evidence-collection-genetic-evidence/curating-variant-information#phase-status) for details)
+
+
 ## 2024-08-13
 ### Variant Curation Interface (VCI) 
 * The Variant Curation Interface now supports the criteria strength "Very Strong" for PM6, PS3, and PS4. 
