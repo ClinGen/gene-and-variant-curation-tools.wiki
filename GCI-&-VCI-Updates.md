@@ -1,5 +1,9 @@
 # 2.0 GCI/VCI Platform
 
+## 2024-09-23
+### Variant Curation Interface (VCI) 
+*  The REVEL scores displayed in the Variant Type tab have been updated. The VCI now displays all transcripts which have a REVEL score, with their associated score and [MANE](https://www.ncbi.nlm.nih.gov/refseq/MANE/) status. The data is sourced from ClinGen's Linked Data Hub [LDH](https://ldh.clinicalgenome.org/ldh/ui/).  
+
 ## 2024-09-16
 ### Gene Curation Interface (GCI)
 * Phase status can now be specified in the gene curation evidence for AR and semidominant conditions (see [Help Documentation](https://vci-gci-docs.clinicalgenome.org/vci-gci-docs/gci-help/evidence-collection-genetic-evidence/curating-variant-information#phase-status) for details)
