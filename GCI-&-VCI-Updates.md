@@ -1,4 +1,16 @@
 # 2.0 GCI/VCI Platform
+## 2024-12-04
+### Variant Curation Interface (VCI) 
+* The VCI now displays additional information to VCEP curators about the CSpec documents (MOI and disease terms) during CSpec selection.  
+### VCI and GCI 
+* The interfaces now block curators from adding preprint publications, and visually warn users of preprints that have already been added as evidence. 
+
+## 2024-11-06
+### Gene Curation Interface (GCI) 
+* Users can now update secondary contributors, secondary approvers, approval dates, and make minor edits such as typo corrections to the evidence summary itself using a new “Edit Published Summary” button. The Edit Published Summary button is intended for administrative updates only. 
+
+* A record of all historical changes to the published summary will be viewable via a new “View Published Edit History” link in the GCI. For a guide on how to use this new GCI feature, please see the [GCI Help Documentation on Editing and Re-Publishing a Published Summary](https://vci-gci-docs.clinicalgenome.org/vci-gci-docs/gci-help/publishing-an-approved-gene-disease-record/editing-and-re-publishing-a-published-summary). You can also view the  [YouTube recording of the Biocurator Working Group call](https://youtu.be/0RnGM_qqnTY). 
+
 
 ## 2024-09-23
 ### Variant Curation Interface (VCI) 
