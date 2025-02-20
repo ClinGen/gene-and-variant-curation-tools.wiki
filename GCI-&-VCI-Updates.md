@@ -1,4 +1,13 @@
 # 2.0 GCI/VCI Platform
+
+## 2025-02-20
+### Gene Curation Interface (GCI) 
+* The GCI landing page has been redesigned to highlight the evidence scored per source. This improved user experience is intended to assist curators in navigating the GCI. Components of this feature include: 
+    * A streamlined visual experience on the landing page. 
+    * A new modal to add/edit notes, and view publication abstracts and SCV comments.
+    * The prominent display of scored points on the landing page. 
+    * Prominent visual indicators of which sources are the earliest reports of a variant in the literature and/or have non-scorable evidence.
+
 ## 2024-12-04
 ### Variant Curation Interface (VCI) 
 * The VCI now displays additional information to VCEP curators about the CSpec documents (MOI and disease terms) during CSpec selection.  
