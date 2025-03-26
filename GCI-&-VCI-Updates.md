@@ -1,5 +1,10 @@
 # 2.0 GCI/VCI Platform
 
+## 2025-03-26
+### Variant Curation Interface (VCI) 
+* Updated links to continue support for identifying ClinVar variants in the same codon as the variant being considered, and updated HGNC links. 
+
+
 ## 2025-02-20
 ### Gene Curation Interface (GCI) 
 * The GCI landing page has been redesigned to highlight the evidence scored per source. This improved user experience is intended to assist curators in navigating the GCI. Components of this feature include: 
