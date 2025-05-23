@@ -1,4 +1,9 @@
 # 2.0 GCI/VCI Platform
+## 2025-02-20
+### Variant Curation Interface (VCI)
+* The VCI now displays population data from gnomad version 4.1, the data is sourced from ClinGen's Linked Data Hub.
+### The Variant and Gene Curation Interfaces (VCI & GCI)
+* Both interfaces now display the type of ClinGen affiliation (VCEP or GCEP) in the affiliation name. 
 
 ## 2025-03-26
 ### Variant Curation Interface (VCI) 
