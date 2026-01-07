@@ -5,6 +5,12 @@
 
 * For a guide on how to use this new GCI feature, please see our [GCI Help Documentation](https://vci-gci-docs.clinicalgenome.org/vci-gci-docs/gci-help/evidence-collection-genetic-evidence/curating-variant-information#population-data-in-the-gci)
 
+## 2025-12-17
+### Variant and Gene Curation TEST site
+* The demo/test site (at https://curation-test.clinicalgenome.org/) is wiped of curation data annually. 
+* This does NOT affect any data or curation work in the production site (https://curation.clinicalgenome.org/).
+* This does NOT affect user access to the demo/test site once the wipe is complete.
+
 ## 2025-05-20
 ### Variant Curation Interface (VCI)
 * The VCI now displays population data from gnomad version 4.1, the data is sourced from ClinGen's Linked Data Hub.
