@@ -1,4 +1,10 @@
 # 2.0 GCI/VCI Platform
+##2026-01-07
+### Gene Curation Interface (GCI) 
+* Variants curated for individual probands in the GCI will now display the gnomAD v4.1 GroupMax Filtering Allele Frequency table as well as links to the variant in gnomAD. For variants from older records, users will be able to select to retrieve gnomAD data for the variants from within the Individual Variant Section of the GCI.
+
+* For a guide on how to use this new GCI feature, please see our [GCI Help Documentation](https://vci-gci-docs.clinicalgenome.org/vci-gci-docs/gci-help/evidence-collection-genetic-evidence/curating-variant-information#population-data-in-the-gci)
+
 ## 2025-05-20
 ### Variant Curation Interface (VCI)
 * The VCI now displays population data from gnomad version 4.1, the data is sourced from ClinGen's Linked Data Hub.
