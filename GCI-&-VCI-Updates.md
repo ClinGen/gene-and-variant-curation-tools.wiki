@@ -1,4 +1,10 @@
 # 2.0 GCI/VCI Platform
+
+## 2026-07-20
+### Gene Curation Interface (GCI) 
+* The GCI now enforces that that all contributing groups may only be listed once on a curation.  
+
+
 ## 2026-02-02
 ### Gene Curation Interface (GCI) 
 * The GCI now defaults to the Gene-Disease Validity Standard Operating Procedure version 12 (SOPv12). 
