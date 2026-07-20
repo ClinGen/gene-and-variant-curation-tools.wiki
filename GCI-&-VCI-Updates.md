@@ -4,6 +4,9 @@
 ### Gene Curation Interface (GCI) 
 * The GCI now enforces that that all contributing groups may only be listed once on a curation.  
 
+## 2026-06-30
+### Variant and Gene Curation Interfaces (VCI & GCI) 
+* There is now an AI-driven chatbot to assist curators navigating the interfaces help documentation.  
 
 ## 2026-02-02
 ### Gene Curation Interface (GCI) 
