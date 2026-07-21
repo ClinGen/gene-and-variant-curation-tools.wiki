@@ -8,6 +8,10 @@
 ### Variant and Gene Curation Interfaces (VCI & GCI) 
 * There is now an AI-driven chatbot to assist curators navigating the interfaces help documentation.  
 
+## 2026-03-12
+### Gene Curation Interfaces (GCI) 
+* The GCI logic for point ranges for classifications has been updated to match the new SOP. 
+
 ## 2026-02-02
 ### Gene Curation Interface (GCI) 
 * The GCI now defaults to the Gene-Disease Validity Standard Operating Procedure version 12 (SOPv12). 
